@@ -127,6 +127,16 @@ for f in solutions/*.py; do python "$f"; done
 | 103 | tree_balanced.py | Trees | 110. Balanced Binary Tree | Easy |
 | 104 | binary_search_find_peak.py | Binary Search | 162. Find Peak Element | Medium |
 | 105 | bit_manipulation_counting_bits.py | Bit Manipulation | 338. Counting Bits | Easy |
+| 106 | linked_list_add_two_numbers.py | Linked List | 2. Add Two Numbers | Medium |
+| 107 | two_pointer_sort_colors.py | Two Pointers | 75. Sort Colors | Medium |
+| 108 | greedy_jump_game_ii.py | Greedy | 45. Jump Game II | Medium |
+| 109 | greedy_best_time_to_buy_sell_stock_ii.py | Greedy | 122. Best Time to Buy and Sell Stock II | Medium |
+| 110 | tree_symmetric_tree.py | Trees | 101. Symmetric Tree | Easy |
+| 111 | dp_on_trees_unique_bsts.py | DP on Trees | 96. Unique Binary Search Trees | Medium |
+| 112 | stack_longest_valid_parentheses.py | Stack | 32. Longest Valid Parentheses | Hard |
+| 113 | matrix_valid_sudoku.py | Matrix | 36. Valid Sudoku | Medium |
+| 114 | two_pointer_next_permutation.py | Two Pointers | 31. Next Permutation | Medium |
+| 115 | linked_list_cycle_detection.py | Linked List | 141. Linked List Cycle | Easy |
 
 ## Suggested learning order
 
