@@ -137,6 +137,16 @@ for f in solutions/*.py; do python "$f"; done
 | 113 | matrix_valid_sudoku.py | Matrix | 36. Valid Sudoku | Medium |
 | 114 | two_pointer_next_permutation.py | Two Pointers | 31. Next Permutation | Medium |
 | 115 | linked_list_cycle_detection.py | Linked List | 141. Linked List Cycle | Easy |
+| 116 | two_pointer_valid_palindrome.py | Two Pointers | 125. Valid Palindrome | Easy |
+| 117 | sliding_window_find_anagrams.py | Sliding Window | 438. Find All Anagrams in a String | Medium |
+| 118 | tree_serialize_deserialize.py | Trees | 297. Serialize and Deserialize Binary Tree | Hard |
+| 119 | tree_path_sum_iii.py | Trees + Prefix Sum | 437. Path Sum III | Medium |
+| 120 | dynamic_programming_1d_coin_change_ii.py | Dynamic Programming | 518. Coin Change II | Medium |
+| 121 | top_k_elements_k_closest_points.py | Top K Elements | 973. K Closest Points to Origin | Medium |
+| 122 | greedy_partition_labels.py | Greedy | 763. Partition Labels | Medium |
+| 123 | design_time_based_kv_store.py | Design | 981. Time Based Key-Value Store | Medium |
+| 124 | backtracking_combination_sum_ii.py | Backtracking | 40. Combination Sum II | Medium |
+| 125 | bfs_word_ladder.py | BFS | 127. Word Ladder | Hard |
 
 ## Suggested learning order
 
