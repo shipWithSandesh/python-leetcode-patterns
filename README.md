@@ -147,6 +147,16 @@ for f in solutions/*.py; do python "$f"; done
 | 123 | design_time_based_kv_store.py | Design | 981. Time Based Key-Value Store | Medium |
 | 124 | backtracking_combination_sum_ii.py | Backtracking | 40. Combination Sum II | Medium |
 | 125 | bfs_word_ladder.py | BFS | 127. Word Ladder | Hard |
+| 126 | two_pointer_is_subsequence.py | Two Pointers | 392. Is Subsequence | Easy |
+| 127 | sliding_window_min_size_subarray_sum.py | Sliding Window | 209. Minimum Size Subarray Sum | Medium |
+| 128 | sliding_window_permutation_in_string.py | Sliding Window | 567. Permutation in String | Medium |
+| 129 | binary_search_insert_position.py | Binary Search | 35. Search Insert Position | Easy |
+| 130 | dynamic_programming_2d_min_path_sum.py | Dynamic Programming | 64. Minimum Path Sum | Medium |
+| 131 | monotonic_stack_next_greater_element.py | Monotonic Stack | 496. Next Greater Element I | Easy |
+| 132 | tree_same_tree.py | Trees | 100. Same Tree | Easy |
+| 133 | graph_bipartite_check.py | Graph | 785. Is Graph Bipartite? | Medium |
+| 134 | top_k_elements_last_stone_weight.py | Top K Elements | 1046. Last Stone Weight | Easy |
+| 135 | two_pointer_rotate_array.py | Two Pointers | 189. Rotate Array | Medium |
 
 ## Suggested learning order
 
