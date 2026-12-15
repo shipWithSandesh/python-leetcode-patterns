@@ -157,6 +157,16 @@ for f in solutions/*.py; do python "$f"; done
 | 133 | graph_bipartite_check.py | Graph | 785. Is Graph Bipartite? | Medium |
 | 134 | top_k_elements_last_stone_weight.py | Top K Elements | 1046. Last Stone Weight | Easy |
 | 135 | two_pointer_rotate_array.py | Two Pointers | 189. Rotate Array | Medium |
+| 136 | binary_search_median_two_sorted.py | Binary Search | 4. Median of Two Sorted Arrays | Hard |
+| 137 | two_pointer_3sum_closest.py | Two Pointers | 16. 3Sum Closest | Medium |
+| 138 | string_longest_common_prefix.py | String | 14. Longest Common Prefix | Easy |
+| 139 | dynamic_programming_2d_unique_paths_ii.py | Dynamic Programming | 63. Unique Paths II | Medium |
+| 140 | dfs_surrounded_regions.py | DFS | 130. Surrounded Regions | Medium |
+| 141 | greedy_gas_station.py | Greedy | 134. Gas Station | Medium |
+| 142 | k_way_merge_kth_smallest_matrix.py | K-Way Merge | 378. Kth Smallest Element in a Sorted Matrix | Medium |
+| 143 | prefix_sum_contiguous_array.py | Prefix Sum | 525. Contiguous Array | Medium |
+| 144 | sliding_window_max_consecutive_ones_iii.py | Sliding Window | 1004. Max Consecutive Ones III | Medium |
+| 145 | union_find_accounts_merge.py | Union Find | 721. Accounts Merge | Medium |
 
 ## Suggested learning order
 
