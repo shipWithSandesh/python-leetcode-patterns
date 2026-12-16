@@ -167,6 +167,16 @@ for f in solutions/*.py; do python "$f"; done
 | 143 | prefix_sum_contiguous_array.py | Prefix Sum | 525. Contiguous Array | Medium |
 | 144 | sliding_window_max_consecutive_ones_iii.py | Sliding Window | 1004. Max Consecutive Ones III | Medium |
 | 145 | union_find_accounts_merge.py | Union Find | 721. Accounts Merge | Medium |
+| 146 | binary_search_ship_packages.py | Binary Search | 1011. Capacity To Ship Packages Within D Days | Medium |
+| 147 | two_pointer_4sum.py | Two Pointers | 18. 4Sum | Medium |
+| 148 | trees_lca_bst.py | Trees | 235. Lowest Common Ancestor of a BST | Medium |
+| 149 | matrix_search_2d_matrix_ii.py | Matrix Traversal | 240. Search a 2D Matrix II | Medium |
+| 150 | dp_longest_palindromic_subsequence.py | DP | 516. Longest Palindromic Subsequence | Medium |
+| 151 | top_k_kth_largest_stream.py | Top K | 703. Kth Largest Element in a Stream | Easy |
+| 152 | prefix_sum_divisible_by_k.py | Prefix Sum | 974. Subarray Sums Divisible by K | Medium |
+| 153 | binary_search_first_bad_version.py | Binary Search | 278. First Bad Version | Easy |
+| 154 | backtracking_combinations.py | Backtracking | 77. Combinations | Medium |
+| 155 | backtracking_subsets_ii.py | Backtracking | 90. Subsets II | Medium |
 
 ## Suggested learning order
 
