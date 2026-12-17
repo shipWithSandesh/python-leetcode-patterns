@@ -177,6 +177,16 @@ for f in solutions/*.py; do python "$f"; done
 | 153 | binary_search_first_bad_version.py | Binary Search | 278. First Bad Version | Easy |
 | 154 | backtracking_combinations.py | Backtracking | 77. Combinations | Medium |
 | 155 | backtracking_subsets_ii.py | Backtracking | 90. Subsets II | Medium |
+| 156 | string_zigzag_conversion.py | String | 6. Zigzag Conversion | Medium |
+| 157 | string_multiply_strings.py | String | 43. Multiply Strings | Medium |
+| 158 | backtracking_permutations_ii.py | Backtracking | 47. Permutations II | Medium |
+| 159 | linked_list_rotate_list.py | Linked List | 61. Rotate List | Medium |
+| 160 | linked_list_reverse_between.py | Linked List | 92. Reverse Linked List II | Medium |
+| 161 | trees_flatten_to_linked_list.py | Trees | 114. Flatten Binary Tree to Linked List | Medium |
+| 162 | bit_manipulation_reverse_bits.py | Bit Manipulation | 190. Reverse Bits | Easy |
+| 163 | fast_slow_pointers_find_duplicate.py | Fast & Slow Pointers | 287. Find the Duplicate Number | Medium |
+| 164 | greedy_task_scheduler.py | Greedy | 621. Task Scheduler | Medium |
+| 165 | design_queue_using_stacks.py | Design | 232. Implement Queue using Stacks | Easy |
 
 ## Suggested learning order
 
