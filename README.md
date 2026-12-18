@@ -187,6 +187,16 @@ for f in solutions/*.py; do python "$f"; done
 | 163 | fast_slow_pointers_find_duplicate.py | Fast & Slow Pointers | 287. Find the Duplicate Number | Medium |
 | 164 | greedy_task_scheduler.py | Greedy | 621. Task Scheduler | Medium |
 | 165 | design_queue_using_stacks.py | Design | 232. Implement Queue using Stacks | Easy |
+| 166 | two_pointer_remove_duplicates.py | Two Pointers | 26. Remove Duplicates from Sorted Array | Easy |
+| 167 | two_pointer_merge_sorted_array.py | Two Pointers | 88. Merge Sorted Array | Easy |
+| 168 | math_pow_x_n.py | Math / Binary Exponentiation | 50. Pow(x, n) | Medium |
+| 169 | backtracking_n_queens.py | Backtracking | 51. N-Queens | Hard |
+| 170 | stack_simplify_path.py | Stack | 71. Simplify Path | Medium |
+| 171 | dp_triangle.py | Dynamic Programming | 120. Triangle | Medium |
+| 172 | linked_list_copy_random_pointer.py | Linked List | 138. Copy List with Random Pointer | Medium |
+| 173 | sorting_merge_sort_list.py | Merge Sort | 148. Sort List | Medium |
+| 174 | dp_maximal_square.py | Dynamic Programming | 221. Maximal Square | Medium |
+| 175 | dp_perfect_squares.py | Dynamic Programming | 279. Perfect Squares | Medium |
 
 ## Suggested learning order
 
