@@ -197,6 +197,16 @@ for f in solutions/*.py; do python "$f"; done
 | 173 | sorting_merge_sort_list.py | Merge Sort | 148. Sort List | Medium |
 | 174 | dp_maximal_square.py | Dynamic Programming | 221. Maximal Square | Medium |
 | 175 | dp_perfect_squares.py | Dynamic Programming | 279. Perfect Squares | Medium |
+| 176 | math_reverse_integer.py | Math | 7. Reverse Integer | Medium |
+| 177 | math_palindrome_number.py | Math | 9. Palindrome Number | Easy |
+| 178 | string_roman_to_integer.py | String | 13. Roman to Integer | Easy |
+| 179 | string_integer_to_roman.py | String | 12. Integer to Roman | Medium |
+| 180 | linked_list_swap_pairs.py | Linked List | 24. Swap Nodes in Pairs | Medium |
+| 181 | matrix_spiral_matrix_ii.py | Matrix Traversal | 59. Spiral Matrix II | Medium |
+| 182 | two_pointer_remove_duplicates_ii.py | Two Pointers | 80. Remove Duplicates from Sorted Array II | Medium |
+| 183 | tree_max_depth.py | Trees | 104. Maximum Depth of Binary Tree | Easy |
+| 184 | tree_sum_root_to_leaf_numbers.py | Trees | 129. Sum Root to Leaf Numbers | Medium |
+| 185 | dp_wildcard_matching.py | Dynamic Programming | 44. Wildcard Matching | Hard |
 
 ## Suggested learning order
 
